@@ -27,6 +27,8 @@ public class AuthController {
                             result.put("status", "ok");
                             result.put("message", "Login exitoso");
                             result.put("rol", u.getRol());
+                            // --- ¡CAMBIO CLAVE! AÑADIR EL ID DEL USUARIO ---
+                            result.put("id", u.getId()); 
                         },
                         () -> {
                             result.put("status", "error");

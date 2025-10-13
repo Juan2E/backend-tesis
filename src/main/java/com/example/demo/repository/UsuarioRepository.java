@@ -1,10 +1,14 @@
 package com.example.demo.repository;
 
-import com.example.demo.model.Usuario;
+import java.util.List;
+import java.util.Optional;
+
 import org.springframework.data.jpa.repository.JpaRepository;
 
-import java.util.Optional;
+import com.example.demo.model.Usuario;
 
 public interface UsuarioRepository extends JpaRepository<Usuario, Long> {
     Optional<Usuario> findByUsuarioAndPassword(String usuario, String password);
+
+    List<Usuario> findByRol(String rol);
 }
